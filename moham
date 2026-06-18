@@ -1,0 +1,33 @@
+deb http://mirror-linux.runflare.com/debian trixie main contrib non-free non-free-firmware
+deb http://mirror-linux.runflare.com/debian-security trixie-security main contrib non-free non-free-firmware
+رمز دیتابیس 
+mysecretpassword
+برای نصب کتاب خانه هایی پایتون
+mirro pip - pypi 
+mirro:
+"https://package-mirror.liara.ir/repository/pypi/simple"
+روش کار
+pip install -i "https://package-mirror.liara.ir/repository/pypi/simple" -r requirements.txt
+
+برای نصب ابزار تکی 
+pip install -i "https://package-mirror.liara.ir/repository/pypi/simple" pgcli
+
+
+
+
+
+
+
+# اجرای بک‌اند
+cd ~/Project/app/my-app && source venv/bin/activate && uvicorn main:app --reload --host 127.0.0.1 --port 8000
+
+# اجرای فرانت‌اند
+cd ~/Project/app/my-app-vue && npm run dev -- --port 3000
+
+# مشاهده دیتابیس
+psql -h localhost -U myuser -d auth_db -c "SELECT id, username, email, created_at FROM users;"
+
+--------------------------------------------------------------
+نحوه اجرا با داکر 
+cd ~/Project/app/my-app
+docker compose up -d
